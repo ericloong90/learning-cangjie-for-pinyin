@@ -8,7 +8,8 @@
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
-    "build:data": "tsx scripts/build-data.ts"
+    "build:data": "tsx scripts/build-data.ts",
+    "deploy": "npm run build && aws s3 sync out/ s3://learning-cangjie.keepquietandprompt.com/ --profile sgcc-eric-admin --delete"
   },
   "dependencies": {
     "dexie": "^4.2.1",
